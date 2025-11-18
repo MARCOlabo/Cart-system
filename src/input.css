@@ -1,1 +1,50 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+
+.header-custom {
+  @apply bg-gray-900 text-white p-6 text-center italic;
+}
+
+.title-custom {
+  @apply text-3xl font-bold;
+}
+
+.subtitle-custom {
+  @apply text-lg;
+}
+
+.section-title {
+  @apply text-2xl font-semibold mb-6 text-center;
+}
+
+.parts-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6;
+}
+
+.part-card {
+  @apply bg-white shadow-md rounded-lg p-4;
+}
+
+.part-name {
+  @apply text-lg font-semibold mb-2;
+}
+
+.part-price {
+  @apply text-gray-600 mb-2;
+}
+
+.part-desc {
+  @apply text-sm text-gray-500;
+}
+
+.cart-container {
+  @apply max-w-4xl mx-auto mt-12 bg-white p-6 rounded-lg shadow-md;
+}
+
+.cart-title {
+  @apply text-2xl font-semibold mb-4;
+}
+
+.footer-custom {
+  @apply bg-gray-900 text-white text-center p-8 mt-20;
+}
